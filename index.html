@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Poxiverse</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=SN+Pro:ital,wght@0,200..900;1,200..900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="./maine.css" />
+</head>
+
+<body>
+    <div class="nav">
+        <h2>Poxi<span>Verse</span></h2>
+        <ul>
+            <li><a href="#Home">Home</a></li>
+            <li><a href="#About">About</a></li>
+            <li><a href="#Services">Services</a></li>
+            <li><a href="#Design">Design</a></li>
+            <li><a href="#Bolg">Bolg</a></li>
+            <li><a href="#Teams">Teams</a></li>
+            <li><a href="#Contact">Contact</a></li>
+        </ul>
+
+        <div id="loginModal" class="modal">
+            <div class="modal-content">
+                <h2>Login</h2>
+
+                <form id="loginForm" autocomplete="off">
+                    <input type="text" id="name" placeholder="Please enter your name" required autocomplete="off" />
+                    <input type="email" id="email" placeholder="Please enter your Email" required autocomplete="off" />
+                    <input type="tel" id="phone" placeholder="Please enter your phone number" required
+                        autocomplete="off" />
+                    <button type="submit">Enter</button>
+                </form>
+            </div>
+        </div>
+
+        <div id="customAlert" class="custom-alert">
+            <p id="alertText"></p>
+        </div>
+    </div>
+    <div class="page-1" id="Home">
+        <div class="text-page1">
+            <img src="./img/hellow-hand-icon.png" alt="" />
+            <small>Welcome My Friend!</small>
+            <h1>My name is Emma Freeman, a <span>Art Director</span></h1>
+            <button>Download CV</button>
+        </div>
+        <div class="img-page-1">
+            <div class="img-hero">
+                <img src="./img/hero.png" alt="" />
+            </div>
+            <div class="img-element-1">
+                <img src="./img/element-1.png" alt="" />
+            </div>
+            <div class="img-element-2">
+                <img src="./img/element-2.png" alt="" />
+            </div>
+        </div>
+        <div class="text-img-2">
+            <button class="button">
+                <p class="button__text">
+                    <span style="--index: 0">S</span>
+                    <span style="--index: 1">c</span>
+                    <span style="--index: 2">r</span>
+                    <span style="--index: 3">o</span>
+                    <span style="--index: 4">l</span>
+                    <span style="--index: 5">l</span>
+                    <span style="--index: 6">-</span>
+                    <span style="--index: 7">d</span>
+                    <span style="--index: 8">o</span>
+                    <span style="--index: 9">w</span>
+                    <span style="--index: 10">n</span>
+                    <span style="--index: 11"> </span>
+                    <span style="--index: 12">S</span>
+                    <span style="--index: 13">c</span>
+                    <span style="--index: 14">r</span>
+                    <span style="--index: 15">o</span>
+                    <span style="--index: 16">l</span>
+                    <span style="--index: 17">l</span>
+                    <span style="--index: 18">-</span>
+                    <span style="--index: 19">d</span>
+                    <span style="--index: 20">o</span>
+                    <span style="--index: 21">w</span>
+                    <span style="--index: 22">n</span>
+                </p>
+
+                <div class="button__circle">
+                    <svg viewBox="0 0 14 15" fill="none" xmlns="http://www.w3.org/2000/svg" class="button__icon"
+                        width="14">
+                        <path
+                            d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z"
+                            fill="currentColor"></path>
+                    </svg>
+
+                    <svg viewBox="0 0 14 15" fill="none" width="14" xmlns="http://www.w3.org/2000/svg"
+                        class="button__icon button__icon--copy">
+                        <path
+                            d="M13.376 11.552l-.264-10.44-10.44-.24.024 2.28 6.96-.048L.2 12.56l1.488 1.488 9.432-9.432-.048 6.912 2.304.024z"
+                            fill="currentColor"></path>
+                    </svg>
+                </div>
+            </button>
+        </div>
+    </div>
+
+    <div class="page-2" id="About">
+        <div class="text1-page2">
+            <h1>Story About <span>Me</span></h1>
+            <b class="line"></b>
+            <p>
+                Welcome to <span>Poxiverse</span> Where Your ideas come to like We
+                specialize in crafting unique brands, captirating advertising
+                campaignt, and effective digital strategies.
+            </p>
+        </div>
+
+        <div class="text2-page2">
+            <p>
+                Out team Of designers copywriters, and marketers works with passion
+                and dedication to make your businerss stand out we take the time to
+                understand your wision and tindor our approuch to emur your masseage
+                resonates with your target audience.
+            </p>
+
+            <p>
+                Our goal is to help you build an emolional connection with your
+                audence using-edge tools and approaches. We combine our expertise with
+                your unique insights, creating compeling narratines that not only
+                engage but also inspire, trust us with your idea, and we'll transferm
+                it into a successful project that will impress both you and your
+                dients, driving growth and string impact.
+            </p>
+        </div>
+    </div>
+
+    <div class="services" id="Services">
+        <small>Services</small>
+        <p></p>
+        <h1>Our <span>Services</span></h1>
+    </div>
+    <div class="pag-3">
+        <div class="text-page-3">
+            <div class="ui">
+                <h3>UI/UX DESIGN</h3>
+                <p>
+                    We create intuitive and aesthebcally pleasing interfaces to ensure
+                    an exceptional user experience
+                </p>
+                <hr />
+                <b>USER RESEARCH</b>
+                <hr />
+                <b>WEREFRAMING AND POROTOTYPING</b>
+                <hr />
+                <b>VISUAL DESIGN</b>
+                <hr />
+                <b>INTERACTION DESIGN</b>
+            </div>
+            <div class="ui">
+                <h3>BRAND STRATEGY</h3>
+                <p>
+                    We build powerful brand strategies that distinguish your brand and
+                    foster strong connections with your audience.
+                </p>
+                <hr />
+                <b>BRAND POSITIONING </b>
+                <hr />
+                <b>BRAND IDENTITY DEVELOPMENT</b>
+                <hr />
+                <b>BRAND EXPERIENCE</b>
+                <hr />
+                <b>BRAND COMMUNICATION</b>
+            </div>
+            <div class="ui">
+                <h3>MARKETING AND SMM</h3>
+                <p>
+                    We drive engagement and groowth through strategic marketing and
+                    social media management
+                </p>
+                <hr />
+                <b>SOCIAL MEDIA STRATEGY</b>
+                <hr />
+                <b>CONTENT CREATION</b>
+                <hr />
+                <b>COMMUNITY MANAGEMENT</b>
+                <hr />
+                <b>PAID ADVERTISING</b>
+            </div>
+        </div>
+
+        <hr class="hr" />
+        <div class="arrow">
+            <div class="arrow-up">
+                <i class="fa-solid fa-arrow-up fa-rotate-by" style="--fa-rotate-angle: 50deg"></i>
+                <p>READ MORE</p>
+            </div>
+            <div class="arrow-up">
+                <i class="fa-solid fa-arrow-up fa-rotate-by" style="--fa-rotate-angle: 50deg"></i>
+                <p>READ MORE</p>
+            </div>
+            <div class="arrow-up">
+                <i class="fa-solid fa-arrow-up fa-rotate-by" style="--fa-rotate-angle: 50deg"></i>
+                <p>READ MORE</p>
+            </div>
+        </div>
+    </div>
+    <section class="three">
+        <div class="nums">
+            <div class="num-content">
+                <div class="num" data-goal="14">0</div>
+                <span>+</span>
+            </div>
+            <div class="num-content">
+                <div class="num" data-goal="43">0</div>
+                <span>+</span>
+            </div>
+
+            <div class="num-content">
+                <div class="num" data-goal="52">0</div>
+                <span>+</span>
+            </div>
+        </div>
+    </section>
+    <div class="contact-num">
+        <div class="text-num">
+            <p>YEARS EXPERIENCE</p>
+        </div>
+
+        <div class="text-num">
+            <p>UNIQUE CUSTOMERS</p>
+        </div>
+
+        <div class="text-num">
+            <p>COMPLETED PROJECTS</p>
+        </div>
+    </div>
+
+    <div class="design-page-4" id="Design">
+        <span>Design</span>
+        <b></b>
+    </div>
+    <div class="designing">
+        <h2>Designing a <span>Better</span> World Today</h2>
+        <small>VIEW ALL <i class="fa-solid fa-arrow-up-long fa-rotate-90"></i></small>
+    </div>
+
+    <div class="page-4">
+        <div class="img-1-page4">
+            <div class="img-design-1page4">
+                <img src="./img/design-1.jpg" alt="" />
+                <div class="contact-page-4">
+                    <div class="text1-page-4">
+                        <p>CYPERFEATURE</p>
+                    </div>
+                    <div class="text-page-4-arrow">
+                        <i class="fa-solid fa-arrow-up fa-rotate-by" style="--fa-rotate-angle: 50deg"></i>
+                        <p>READ MORE</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="img-design-1page4">
+                <img src="./img/design-2.jpg" alt="" />
+
+                <div class="contact-page-4">
+                    <div class="text1-page-4">
+                        <p>PROJECTION</p>
+                    </div>
+                    <div class="text-page-4-arrow">
+                        <i class="fa-solid fa-arrow-up fa-rotate-by" style="--fa-rotate-angle: 50deg"></i>
+                        <p>READ MORE</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="img-design-1page4">
+                <img src="./img/design-3.jpg" alt="" class="img-disign6" />
+                <div class="contact-page-4">
+                    <div class="text1-page-4">
+                        <p>ULTRAHOLE</p>
+                    </div>
+                    <div class="text-page-4-arrow">
+                        <i class="fa-solid fa-arrow-up fa-rotate-by" style="--fa-rotate-angle: 50deg"></i>
+                        <p>READ MORE</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="img-2-page4">
+            <div class="img-design-1page4">
+                <img src="./img/design-4.jpg" alt="" />
+                <div class="contact-page-4">
+                    <div class="text1-page-4">
+                        <p>THE ALIEN CAR</p>
+                    </div>
+                    <div class="text-page-4-arrow">
+                        <i class="fa-solid fa-arrow-up fa-rotate-by" style="--fa-rotate-angle: 50deg"></i>
+                        <p>READ MORE</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="img-design-1page4">
+                <img src="./img/design-5.jpg" alt="" />
+                <div class="contact-page-4">
+                    <div class="text1-page-4">
+                        <p>EXIT INTO THE SUNSET</p>
+                    </div>
+                    <div class="text-page-4-arrow">
+                        <i class="fa-solid fa-arrow-up fa-rotate-by" style="--fa-rotate-angle: 50deg"></i>
+                        <p>READ MORE</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="img-design-1page4">
+                <img src="./img/design-6.jpg" alt="" />
+
+                <div class="contact-page-4">
+                    <div class="text1-page-4">
+                        <p>NEUTRAL POINT OF GRAVITY</p>
+                    </div>
+                    <div class="text-page-4-arrow">
+                        <i class="fa-solid fa-arrow-up fa-rotate-by" style="--fa-rotate-angle: 50deg"></i>
+                        <p>READ MORE</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="blog" id="Bolg">
+        <b>Blog</b>
+        <p></p>
+    </div>
+    <div class="lastest">
+        <h2>Latest From <span>Blog</span></h2>
+        <small>VIEW ALL <i class="fa-solid fa-arrow-up-long fa-rotate-90"></i></small>
+    </div>
+
+    <div class="swiper">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide">
+                <img src="./img/blog-1.jpg" alt="" />
+                <div class="text1-page-5">
+                    <p>DESIGN</p>
+                    <span>29.08.24</span>
+                </div>
+                <div class="text-page-5">
+                    <p>HOW TO BECOME A GRAPHIC DESIGNER IN 10 SIMPLE STEPS</p>
+                    <small>Lorem ipsum dolor sit amet, consectetur adipisicing
+                        elit...</small>
+                </div>
+                <div class="text-page-5-arrow">
+                    <i class="fa-solid fa-arrow-up fa-rotate-by" style="--fa-rotate-angle: 50deg"></i>
+                    <p>READ MORE</p>
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <img src="./img/blog-2.jpg" alt="" />
+                <div class="text1-page-5">
+                    <p>BRANDING</p>
+                    <span>29.08.24</span>
+                </div>
+                <div class="text-page-5">
+                    <p>10 ESSENTIAL TOOLS EVERY GRAPHIC DESIGNER SHOULD MASTER</p>
+                    <small>Lorem ipsum dolor sit amet, consectetur adipisicing
+                        elit...</small>
+                </div>
+
+                <div class="text-page-5-arrow">
+                    <i class="fa-solid fa-arrow-up fa-rotate-by" style="--fa-rotate-angle: 50deg"></i>
+                    <p>READ MORE</p>
+                </div>
+            </div>
+
+            <div class="swiper-slide">
+                <img src="./img/blog-3.jpg" alt="" />
+                <div class="text1-page-5">
+                    <p>ART</p>
+                    <span>29.08.24</span>
+                </div>
+                <div class="text-page-5">
+                    <p>FROM CONCEPT TO CREATION: THE DESIGN PROCESS EXPLAINED</p>
+                    <small>Lorem ipsum dolor sit amet, consectetur adipisicing
+                        elit...</small>
+                </div>
+                <div class="text-page-5-arrow">
+                    <i class="fa-solid fa-arrow-up fa-rotate-by" style="--fa-rotate-angle: 50deg"></i>
+                    <p>READ MORE</p>
+                </div>
+            </div>
+
+            <div class="swiper-slide">
+                <img src="./img/blog-4.jpg" alt="" />
+                <div class="text1-page-5">
+                    <p>DESIGN</p>
+                    <span>29.08.24</span>
+                </div>
+                <div class="text-page-5">
+                    <p>HOW TO BECOME A GRAPHIC DESIGNER IN 10 SIMPLE STEPS</p>
+                    <small>Lorem ipsum dolor sit amet, consectetur adipisicing
+                        elit...</small>
+                </div>
+                <div class="text-page-5-arrow">
+                    <i class="fa-solid fa-arrow-up fa-rotate-by" style="--fa-rotate-angle: 50deg"></i>
+                    <p>READ MORE</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="page-6">
+        <img src="./img/brand-1.png" alt="" />
+        <img src="./img/brand-2.png" alt="" />
+        <img src="./img/brand-3.png" alt="" />
+        <img src="./img/brand-4.png" alt="" />
+    </div>
+
+    <div class="team" id="Teams">
+        <p>Team</p>
+        <span></span>
+    </div>
+
+    <div class="meet">
+        <h2>Meet Our <span>Team</span></h2>
+        <small>VIEW ALL <i class="fa-solid fa-arrow-up-long fa-rotate-90"></i></small>
+    </div>
+
+    <div class="page-7">
+        <div class="img1-page-7">
+            <img src="./img/team-1.jpg" alt="" />
+            <div class="text-page-7">
+                <p>JAMES</p>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-behance"></i>
+                <i class="fa-brands fa-pinterest"></i>
+                <i class="fa-brands fa-facebook"></i>
+                <span>UI/UX DESIGNER</span>
+            </div>
+        </div>
+        <div class="img1-page-7">
+            <img src="./img/team-2.jpg" alt="" />
+            <div class="text-page-7">
+                <p>EDWARD</p>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-behance"></i>
+                <i class="fa-brands fa-pinterest"></i>
+                <i class="fa-brands fa-facebook"></i>
+                <span>DB ENGINEER</span>
+            </div>
+        </div>
+        <div class="img1-page-7">
+            <img src="./img/team-3.jpg" alt="" />
+            <div class="text-page-7">
+                <p>MONICA</p>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-behance"></i>
+                <i class="fa-brands fa-pinterest"></i>
+                <i class="fa-brands fa-facebook"></i>
+                <span>WEB DEVELOPER</span>
+            </div>
+        </div>
+        <div class="img1-page-7">
+            <img src="./img/team-4.jpg" alt="" />
+            <div class="text-page-7">
+                <p>PAUL</p>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-behance"></i>
+                <i class="fa-brands fa-pinterest"></i>
+                <i class="fa-brands fa-facebook"></i>
+                <span>API DIRICTOR</span>
+            </div>
+        </div>
+    </div>
+    <div class="page-8">
+        <div class="img-page-8">
+            <img src="./img/bannere.jpg" alt="" />
+        </div>
+        <div class="text-page-8">
+            <h2>Let's <span>make an impact</span> together.</h2>
+            <b></b>
+            <p>
+                Welcome to <span>PIXY</span> where your ideas come to life. We
+                specialize in crafting unique brands, captivating advertising
+                campaigns, and effective digital strategies.
+            </p>
+        </div>
+    </div>
+
+    <div class="page-9">
+        <div class="contact" id="Contact">
+            <small>Contact</small>
+            <b></b>
+            <h2>LET'S <span>TALK</span></h2>
+
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name" required />
+                <input type="email" placeholder="Your Email" required />
+                <textarea placeholder="Your Message" required></textarea>
+                <p>
+                    We Promise not to disclose your personal information to third
+                    parties.
+                </p>
+                <button type="submit">SEND MESSAGE</button>
+            </form>
+        </div>
+
+        <div class="google-maps">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d5394.389364506328!2d31.00981985597985!3d30.498139198311712!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sar!2seg!4v1776383096643!5m2!1sar!2seg"
+                style="border: 0" allowfullscreen="" loading="lazy">
+            </iframe>
+        </div>
+    </div>
+    <div class="hr">
+        <b></b>
+    </div>
+
+    <div class="tfoot">
+        <div class="text-1-tfoot">
+            <a href="#">HOME</a>
+            <a href="#">ABOUT</a>
+            <a href="#">SERVICES</a>
+            <a href="#">DESIGN</a>
+            <a href="#">BLOG</a>
+            <a href="#">TEAMS</a>
+            <a href="#">CONTACT</a>
+        </div>
+
+        <div class="icon-tfoot">
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-behance"></i>
+            <i class="fa-brands fa-pinterest"></i>
+            <i class="fa-brands fa-facebook"></i>
+        </div>
+    </div>
+
+    <div class="rights">
+        <b></b>
+        <p>2025 All rights reserved. by <span>K2INFOCOM</span></p>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+    <script src="./maine.js"></script>
+</body>
+
+</html>
